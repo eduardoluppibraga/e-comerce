@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+}
+
+header{
+    text-align: center;
+    background-color: #C0C0C0;
+    position: sticky;
+    top:  0;
+    z-index: 1000;
+    height: 150px;
+}
+
+header>ul>li{
+    display: inline-block;
+    width: 7%;
+}
+
+.logos{
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    margin-left: 25px;
+}
+
+.produtos_no_carrinho{
+    margin-left: 50%;
+}
+
+h2{
+    
+    
+}
+
+.logo{
+    position: relative;
+    top: 28px;
+}
+
+a{
+    text-decoration: none;
+    color: black;   
+}
+
+.tamanho{
+    width: 58px;
+    height: 58px;
+    position: relative;
+    top: 20px;
+}
+
+.logos{
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    margin-left: 25px;
+}
+
+footer{
+    height: 300px;
+    width: 100%;
+    background-color: #004B8D;
+    top: 300px;
+    position: relative;
+    z-index: -1;
+    display: flex;
+}
+
+footer>ul>li{
+    list-style: none; 
+}

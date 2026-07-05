@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+}
+
+header{
+    text-align: center;
+    background-color: #C0C0C0;
+    position: sticky;
+    top:  0;
+    z-index: 1000;
+    height: 150px;
+}
+
+header>ul>li{
+    display: inline-block;
+    width: 7%;
+    vertical-align: middle;
+}
+
+.deitar{
+    top: 43px;
+    position: relative;
+}
+
+h1{
+    font-size: 22px;
+    padding: 30px;
+}
+
+a{
+    text-decoration: none;
+    color: black;   
+}
+
+.tamanho{
+    width: 58px;
+    height: 58px;
+}
+
+.redeS{
+    height: 200px;
+    width: 200px;
+    top: 170px;
+    position: relative;
+}
+
+#rede_social{
+    position: relative;
+    top: 200px;
+}
+
+footer{
+    height: 300px;
+    width: 100%;
+    background-color: #004B8D;
+    top: 385px;
+    position: relative;
+    z-index: -1;
+    display: flex;
+}
+
+.logos{
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    margin-left: 25px;
+}
+
+.pagamento{
+    line-height: 1.8;
+}
+
+footer>ul>li{
+    list-style: none; 
+}
